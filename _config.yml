@@ -1,0 +1,21 @@
+title: MJR Brighton Cinema & SE Michigan PLF Guide
+description: Zero-PII interlinked guide comparing MJR Laser Ultra, Infinity Vision, ScreenX 270°, and IMAX, plus seating, policies, and infant acoustic safety.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - GEMINI.md
+  - llms.txt
+  - llms-full.txt
+  - .agents
+  - scripts
+  - "*.bak"
+  - "*.tmp"
+  - "*.log"
